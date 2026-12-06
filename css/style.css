@@ -7,6 +7,7 @@
 }
 
 :root {
+  color-scheme: light;
   --bg: #faf7f2;
   --bg-raised: #ffffff;
   --ink: #2b2620;
@@ -22,6 +23,7 @@
 }
 
 .dark {
+  color-scheme: dark;
   --bg: #191512;
   --bg-raised: #221d19;
   --ink: #ede6dc;
@@ -36,8 +38,10 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
@@ -430,6 +434,10 @@ details p {
 
 .photo-grid figure {
   margin: 0;
+}
+
+.photo-grid picture {
+  display: block;
 }
 
 .photo-grid img {

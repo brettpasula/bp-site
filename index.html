@@ -5,13 +5,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Brett Pasula</title>
   <meta name="description" content="Brett Pasula is a developer and leader building software that makes an impact." />
+  <link rel="canonical" href="https://brettpasula.com/" />
   <link rel="icon" href="favicon.ico" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://brettpasula.com/" />
+  <meta property="og:site_name" content="Brett Pasula" />
+  <meta property="og:title" content="Brett Pasula" />
+  <meta property="og:description" content="Brett Pasula is a developer and leader building software that makes an impact." />
+  <meta property="og:image" content="https://brettpasula.com/assets/img/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Brett Pasula — software engineering, leadership, AI" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Brett Pasula",
+    "url": "https://brettpasula.com/",
+    "image": "https://brettpasula.com/assets/img/og-card.jpg",
+    "jobTitle": "Manager, Software Engineering",
+    "worksFor": { "@type": "Organization", "name": "IFS Copperleaf" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Simon Fraser University" },
+      { "@type": "CollegeOrUniversity", "name": "University of British Columbia" }
+    ],
+    "address": { "@type": "PostalAddress", "addressRegion": "BC", "addressCountry": "CA" },
+    "sameAs": [
+      "https://github.com/brettpasula",
+      "https://www.linkedin.com/in/brettpasula/"
+    ]
+  }
+  </script>
+
   <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
   <script>
     // Apply saved/preferred theme before first paint to avoid a flash.
     (function () {
-      var saved = localStorage.getItem("bp-theme");
+      var saved = null;
+      try { saved = localStorage.getItem("bp-theme"); } catch (e) {}
       var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
       if (dark) document.documentElement.classList.add("dark");
     })();
@@ -26,7 +61,7 @@
         <a href="#experience">Experience</a>
         <a href="#gallery">Gallery</a>
         <a href="#contact">Contact</a>
-        <button id="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
           <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
             <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
             <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -262,19 +297,35 @@
       <h2><span class="section-number">03</span> Gallery</h2>
       <div class="photo-grid">
         <figure>
-          <img src="assets/img/maui.jpg" alt="Coastal view in Maui" loading="lazy" width="1400" height="929" />
+          <picture>
+            <source type="image/avif" srcset="assets/img/maui-700.avif 700w, assets/img/maui-1400.avif 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
+            <source type="image/webp" srcset="assets/img/maui-700.webp 700w, assets/img/maui-1400.webp 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
+            <img src="assets/img/maui.jpg" alt="Coastal view in Maui" loading="lazy" decoding="async" width="1400" height="929" />
+          </picture>
           <figcaption>Maui, Hawaii</figcaption>
         </figure>
         <figure>
-          <img src="assets/img/milan.jpg" alt="Architecture in Milan" loading="lazy" width="1400" height="1050" />
+          <picture>
+            <source type="image/avif" srcset="assets/img/milan-700.avif 700w, assets/img/milan-1400.avif 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
+            <source type="image/webp" srcset="assets/img/milan-700.webp 700w, assets/img/milan-1400.webp 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
+            <img src="assets/img/milan.jpg" alt="Architecture in Milan" loading="lazy" decoding="async" width="1400" height="1050" />
+          </picture>
           <figcaption>Milan, Italy</figcaption>
         </figure>
         <figure>
-          <img src="assets/img/chalkidiki.jpg" alt="Coastline in Chalkidiki" loading="lazy" width="1400" height="1050" />
+          <picture>
+            <source type="image/avif" srcset="assets/img/chalkidiki-700.avif 700w, assets/img/chalkidiki-1400.avif 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
+            <source type="image/webp" srcset="assets/img/chalkidiki-700.webp 700w, assets/img/chalkidiki-1400.webp 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
+            <img src="assets/img/chalkidiki.jpg" alt="Coastline in Chalkidiki" loading="lazy" decoding="async" width="1400" height="1050" />
+          </picture>
           <figcaption>Chalkidiki, Greece</figcaption>
         </figure>
         <figure>
-          <img src="assets/img/towerofhercules.jpg" alt="The Tower of Hercules" loading="lazy" width="1400" height="1050" />
+          <picture>
+            <source type="image/avif" srcset="assets/img/towerofhercules-700.avif 700w, assets/img/towerofhercules-1400.avif 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
+            <source type="image/webp" srcset="assets/img/towerofhercules-700.webp 700w, assets/img/towerofhercules-1400.webp 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
+            <img src="assets/img/towerofhercules.jpg" alt="The Tower of Hercules" loading="lazy" decoding="async" width="1400" height="1050" />
+          </picture>
           <figcaption>Tower of Hercules, Spain</figcaption>
         </figure>
       </div>
