@@ -95,13 +95,6 @@
           <path d="M-20 270 C 100 180, 350 260, 510 210 S 660 120, 920 150"/>
           <path d="M-20 220 C 90 140, 360 210, 520 160 S 650 80, 920 100"/>
         </g>
-        <g class="section-line">
-          <line x1="455" y1="395" x2="845" y2="205" />
-          <circle cx="455" cy="395" r="4" />
-          <circle cx="845" cy="205" r="4" />
-          <text x="440" y="420">A</text>
-          <text x="852" y="196">A′</text>
-        </g>
       </svg>
       <div class="hero-content">
         <p class="hero-eyebrow">Cross-section A–A′</p>
@@ -113,7 +106,19 @@
           <a class="button button-solid" href="#about">Dig in <span aria-hidden="true">↓</span></a>
           <a class="button" href="#contact">Get in touch</a>
         </div>
+        <svg class="section-line" viewBox="0 0 360 64" aria-hidden="true">
+          <line x1="24" y1="46" x2="326" y2="18" />
+          <circle cx="24" cy="46" r="4" />
+          <circle cx="326" cy="18" r="4" />
+          <text x="8" y="62">A</text>
+          <text x="334" y="14">A′</text>
+        </svg>
       </div>
+      <picture class="hero-portrait">
+        <source type="image/avif" srcset="assets/img/portrait-400.avif 400w, assets/img/portrait-800.avif 800w" sizes="(max-width: 40rem) 6.5rem, (max-width: 73rem) 30vw, 22rem" />
+        <source type="image/webp" srcset="assets/img/portrait-400.webp 400w, assets/img/portrait-800.webp 800w" sizes="(max-width: 40rem) 6.5rem, (max-width: 73rem) 30vw, 22rem" />
+        <img src="assets/img/portrait-800.webp" alt="Illustrated portrait of Brett Pasula" width="800" height="833" fetchpriority="high" decoding="async" />
+      </picture>
       <div class="ground" aria-hidden="true"></div>
     </section>
 

@@ -238,7 +238,16 @@ body {
   pointer-events: none;
 }
 
-/* The line of section A–A′, which the rest of the page is a cut along. */
+/* The line of section A–A′, which the rest of the page is a cut along.
+   Drawn on the map below the buttons, clear of the portrait. */
+.section-line {
+  position: absolute;
+  top: calc(100% + 1.25rem);
+  left: calc(var(--body-x) - 4.5rem);
+  width: 22.5rem;
+  overflow: visible;
+}
+
 .section-line line {
   stroke: var(--accent);
   stroke-width: 1.5;
@@ -295,8 +304,78 @@ body {
   gap: 0.75rem;
 }
 
+/* Portrait standing at the surface, on top of the grass. */
+.hero-portrait {
+  display: block;
+  position: absolute;
+  bottom: 0.7rem; /* just above the tallest grass blades */
+  right: max(1.25rem, calc(50% - var(--page-w) / 2 - 1rem));
+  width: clamp(13rem, 30vw, 22rem);
+}
+
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dark .hero-portrait img {
+  filter: brightness(0.9) saturate(0.92);
+}
+
+/* Tablets: shorten the section line so it stays clear of the portrait. */
+@media (max-width: 52rem) {
+  .section-line {
+    width: 17rem;
+  }
+}
+
+/* Phones: a small portrait sits beside the tagline. The hero becomes
+   a grid and .hero-content dissolves into it, so the portrait (which follows
+   the text in the source) can share the tagline's row. */
+@media (max-width: 40rem) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 1rem;
+    padding-left: calc(1.25rem + var(--body-x));
+  }
+
+  .hero-content {
+    display: contents;
+  }
+
+  .hero-eyebrow,
+  .hero-name,
+  .hero-cta {
+    grid-column: 1 / -1;
+  }
+
+  .hero-description {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  /* No room for the section line beside the portrait. */
+  .section-line {
+    display: none;
+  }
+
+  .hero-portrait {
+    grid-column: 2;
+    grid-row: 3;
+    align-self: center;
+    position: relative;
+    right: auto;
+    width: 6.5rem;
+    /* Same vertical margins as the tagline, so the two centre together. */
+    margin: 1.25rem 0 2rem;
+  }
+}
+
 /* Ground line with grass where the cross-section begins. */
 .ground {
+  z-index: 1;
   position: absolute;
   left: 0;
   right: 0;
@@ -908,10 +987,6 @@ details p {
     padding: 2.75rem 0 3.25rem;
   }
 
-  /* The section line would run through the hero text on a phone. */
-  .section-line {
-    display: none;
-  }
 }
 
 /* ---- Travel page: a flight log ---------------------------------------------- */
