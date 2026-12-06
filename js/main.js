@@ -36,3 +36,34 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+if ("IntersectionObserver" in window) {
+  // Deposit each rock layer as it scrolls into view.
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    root.classList.add("is-animated");
+    const deposit = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-deposited");
+            deposit.unobserve(entry.target);
+          }
+        }
+      },
+      { rootMargin: "0px 0px -15% 0px" }
+    );
+    document.querySelectorAll(".layer, .stratum").forEach((el) => deposit.observe(el));
+  }
+
+  // Show which layer is in the middle of the screen in the nav.
+  const readout = document.querySelector(".depth-readout");
+  const layers = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) readout.textContent = entry.target.dataset.layer;
+      }
+    },
+    { rootMargin: "-45% 0px -50% 0px" }
+  );
+  document.querySelectorAll("[data-layer]").forEach((el) => layers.observe(el));
+}

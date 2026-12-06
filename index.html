@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Brett Pasula</title>
-  <meta name="description" content="Brett Pasula is a developer and leader building software that makes an impact." />
+  <meta name="description" content="Brett Pasula builds strong teams and connects engineering to the business." />
   <link rel="canonical" href="https://brettpasula.com/" />
   <link rel="icon" href="favicon.ico" />
 
@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://brettpasula.com/" />
   <meta property="og:site_name" content="Brett Pasula" />
   <meta property="og:title" content="Brett Pasula" />
-  <meta property="og:description" content="Brett Pasula is a developer and leader building software that makes an impact." />
+  <meta property="og:description" content="Brett Pasula builds strong teams and connects engineering to the business." />
   <meta property="og:image" content="https://brettpasula.com/assets/img/og-card.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -55,11 +55,14 @@
 <body>
   <header class="site-header">
     <nav class="site-nav" aria-label="Main">
-      <a class="brand" href="#top">BP</a>
+      <div class="nav-brand">
+        <a class="brand" href="#top">BP</a>
+        <span class="depth-readout" aria-hidden="true">Surface</span>
+      </div>
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
-        <a href="#gallery">Gallery</a>
+        <a href="travel.html">Travel</a>
         <a href="#contact">Contact</a>
         <button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
           <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
@@ -80,7 +83,8 @@
   </header>
 
   <main id="top">
-    <section class="hero">
+    <!-- Surface: the map view. The page below is the cross-section along A–A′. -->
+    <section class="hero layer" data-layer="Surface">
       <svg class="hero-topo" viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <g fill="none" stroke="currentColor" stroke-width="1.5">
           <path d="M-20 520 C 150 460, 260 560, 430 500 S 720 420, 920 480"/>
@@ -91,268 +95,297 @@
           <path d="M-20 270 C 100 180, 350 260, 510 210 S 660 120, 920 150"/>
           <path d="M-20 220 C 90 140, 360 210, 520 160 S 650 80, 920 100"/>
         </g>
+        <g class="section-line">
+          <line x1="455" y1="395" x2="845" y2="205" />
+          <circle cx="455" cy="395" r="4" />
+          <circle cx="845" cy="205" r="4" />
+          <text x="440" y="420">A</text>
+          <text x="852" y="196">A′</text>
+        </g>
       </svg>
       <div class="hero-content">
-        <p class="hero-eyebrow">Hello, I’m</p>
+        <p class="hero-eyebrow">Cross-section A–A′</p>
         <h1 class="hero-name">Brett Pasula</h1>
         <p class="hero-description">
-          Developer and leader building software that makes an impact.
+          I build strong teams and connect engineering to the business.
         </p>
         <div class="hero-cta">
-          <a class="button button-solid" href="#about">About me</a>
-          <a class="button" href="#experience">Experience</a>
+          <a class="button button-solid" href="#about">Dig in <span aria-hidden="true">↓</span></a>
           <a class="button" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="ground" aria-hidden="true"></div>
+    </section>
+
+    <section id="about" class="layer" data-layer="Topsoil">
+      <div class="layer-inner">
+        <div class="layer-label" aria-hidden="true"><b>01</b><span>Topsoil</span></div>
+        <div class="layer-rock" data-rock="soil" style="--resist: 0.7" aria-hidden="true"><span></span></div>
+        <div class="layer-body">
+          <h2>About</h2>
+          <p class="intro">
+            I lead the extensions and integrations team at IFS Copperleaf, where
+            I’ve grown from co&#8209;op student to manager over seven years. Along the
+            way I’ve led the team that delivered the product’s first
+            machine-learning feature, built tooling for its agentic AI, and
+            completed an MBA at SFU’s Beedie School of Business.
+          </p>
+          <p class="location">
+            British Columbia, Canada · working remotely and regularly on-site in Vancouver
+          </p>
+
+          <h3>AI</h3>
+          <ul class="tags">
+            <li>AI-Native Development</li>
+            <li>Agentic AI</li>
+            <li>Agent Tooling</li>
+            <li>MCP</li>
+            <li>Claude Code</li>
+            <li>Codex</li>
+          </ul>
+
+          <h3>Technical</h3>
+          <ul class="tags">
+            <li>Full Stack</li>
+            <li>.NET</li>
+            <li>C#</li>
+            <li>Angular</li>
+            <li>Oracle SQL</li>
+            <li>Azure</li>
+            <li>AWS</li>
+            <li>Containers</li>
+            <li>Test Automation</li>
+            <li>Selenium</li>
+            <li>Cypress</li>
+          </ul>
+
+          <h3>Leadership</h3>
+          <ul class="tags">
+            <li>People Management</li>
+            <li>Team Leadership</li>
+            <li>Technical Strategy</li>
+            <li>Product Thinking</li>
+            <li>Mentorship</li>
+            <li>Quality Culture</li>
+          </ul>
+
+          <h3>Personal Interests</h3>
+          <ul class="tags">
+            <li>Golf</li>
+            <li>Gardening</li>
+            <li>Geology</li>
+            <li>Aviation</li>
+            <li>Travel</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section">
-      <h2><span class="section-number">01</span> About</h2>
-
-      <p class="intro">
-        I lead the extensions and integrations team at IFS Copperleaf, where
-        I’ve grown from co&#8209;op student to manager over seven years. Along the
-        way I’ve led the team that delivered the product’s first
-        machine-learning feature, built tooling for its agentic AI, and
-        completed an MBA at SFU’s Beedie School of Business.
-      </p>
-      <p class="location">
-        British Columbia, Canada · working remotely and regularly on-site in Vancouver
-      </p>
-
-      <h3>Technical</h3>
-      <ul class="tags">
-        <li>Full Stack</li>
-        <li>.NET</li>
-        <li>C#</li>
-        <li>Angular</li>
-        <li>Oracle SQL</li>
-        <li>Azure</li>
-        <li>AWS</li>
-        <li>Containers</li>
-        <li>Test Automation</li>
-        <li>Selenium</li>
-        <li>Cypress</li>
-      </ul>
-
-      <h3>AI</h3>
-      <ul class="tags">
-        <li>Agentic AI</li>
-        <li>AI-Assisted Development</li>
-        <li>Claude Code</li>
-        <li>Cursor</li>
-        <li>Codex</li>
-        <li>MCP</li>
-      </ul>
-
-      <h3>Leadership</h3>
-      <ul class="tags">
-        <li>People Management</li>
-        <li>Team Leadership</li>
-        <li>Technical Strategy</li>
-        <li>Product Thinking</li>
-        <li>Mentorship</li>
-        <li>Quality Culture</li>
-      </ul>
-
-      <h3>Personal Interests</h3>
-      <ul class="tags">
-        <li>Golf</li>
-        <li>Gardening</li>
-        <li>Geology</li>
-        <li>Travel</li>
-      </ul>
-
-      <h3>Education</h3>
-      <details>
-        <summary>
-          <span class="edu-title">Master of Business Administration</span>
-          <span class="edu-meta">Simon Fraser University · 2026</span>
-        </summary>
-        <p>
-          I completed my MBA at Simon Fraser University’s Beedie School of
-          Business, complementing my technical background with deeper expertise
-          in leadership, strategy, finance, and operations.
-        </p>
-      </details>
-      <details>
-        <summary>
-          <span class="edu-title">Bachelor of Computer Science</span>
-          <span class="edu-meta">University of British Columbia · 2021</span>
-        </summary>
-        <p>
-          An introductory programming course I took as part of my former studies
-          initiated my interest in computer programming. In the fall of 2018 I
-          returned to UBC to complete my Bachelor of Computer Science. As part
-          of my BCS degree I completed a co-op term and courses on algorithms,
-          data structures, data visualization, hardware, machine learning,
-          networking and relational databases. I supplemented my degree with
-          additional business courses on financial and managerial accounting,
-          entrepreneurship, ethics, and processes and operations.
-        </p>
-      </details>
-      <details>
-        <summary>
-          <span class="edu-title">Bachelor of Science, Geology</span>
-          <span class="edu-meta">University of British Columbia · 2018</span>
-        </summary>
-        <p>
-          I moved to the west coast of Canada in the early 2010s to attend the
-          University of British Columbia (UBC) and play on the Thunderbirds golf
-          team. I graduated with a Bachelor of Science in Geology with
-          Distinction in 2018. As part of my studies I completed courses on
-          geochemistry, geomorphology, GIS, groundwater hydrology, igneous,
-          metamorphic and sedimentary petrology, soils, statistics, structural
-          geology, and volcanology. I worked a summer season in northeast BC
-          assisting with a seismic survey (and back in the lab on off weeks),
-          and another season in the Golden Triangle working with a junior
-          exploration company.
-        </p>
-      </details>
-    </section>
-
-    <section id="experience" class="section">
-      <h2><span class="section-number">02</span> Experience</h2>
-
-      <div class="company">
-        <span class="company-name">IFS Copperleaf</span>
-        <span class="company-meta">Sep 2019 – Present</span>
-      </div>
-      <p class="company-summary">
-        Enterprise decision analytics software for organizations that manage
-        critical infrastructure.
-      </p>
-
-      <ol class="timeline">
-        <li class="role">
-          <div class="role-header">
-            <span class="role-title">Manager, Software Engineering</span>
-            <span class="role-meta">Oct 2026 – Present</span>
+    <section id="experience" class="layer" data-layer="Copperleaf Formation">
+      <div class="layer-inner">
+        <div class="layer-label" aria-hidden="true"><b>02</b><span>Copperleaf Fm.</span></div>
+        <div class="layer-rock" data-rock="covered" style="--resist: 1" aria-hidden="true"><span></span></div>
+        <div class="layer-body">
+          <h2>Experience</h2>
+          <div class="formation">
+            <span class="company-name">IFS Copperleaf</span>
+            <span class="company-meta">Sep 2019 – Present</span>
+            <p class="company-summary">
+              Enterprise decision analytics software for organizations that manage
+              critical infrastructure.
+            </p>
           </div>
-          <ul>
-            <li>Lead a team of six that owns the product’s extensions and integrations, including parts of authentication.</li>
-          </ul>
-        </li>
-        <li class="role">
-          <div class="role-header">
-            <span class="role-title">Senior Lead Software Engineer</span>
-            <span class="role-meta">Dec 2024 – Oct 2026</span>
-          </div>
-          <ul>
-            <li>Built tooling for an agentic AI platform that shipped inside the product.</li>
-            <li>Helped ship an agentic, customizable module that guides users through entering investments.</li>
-            <li>Championed the extensions and integrations area before moving into management.</li>
-          </ul>
-        </li>
-        <li class="role">
-          <div class="role-header">
-            <span class="role-title">Software Developer</span>
-            <span class="role-meta">Apr 2024 – Dec 2024</span>
-          </div>
-          <ul>
-            <li>Joined the team building a new risk management module, which lets customers manage risk top&#8209;down, starting from the risk itself, alongside the product’s bottom&#8209;up, asset&#8209;level view.</li>
-          </ul>
-        </li>
-        <li class="role">
-          <div class="role-header">
-            <span class="role-title">Investment Valuation Team Lead</span>
-            <span class="role-meta">Apr 2022 – May 2024</span>
-          </div>
-          <ul>
-            <li>Led a team of 8–10 that owned investment valuation, including investment entry, forecasting and alternative valuation.</li>
-            <li>The team delivered the product’s first machine-learning feature, a forerunner of the LLM&#8209;enabled workflows that followed.</li>
-          </ul>
-        </li>
-        <li class="role">
-          <div class="role-header">
-            <span class="role-title">Software Developer</span>
-            <span class="role-meta">Sep 2021 – Apr 2022</span>
-          </div>
-          <ul>
-            <li>Moved from test automation into product development on the investment valuation team.</li>
-          </ul>
-        </li>
-        <li class="role">
-          <div class="role-header">
-            <span class="role-title">Automation Developer</span>
-            <span class="role-meta">May 2020 – Sep 2021</span>
-          </div>
-          <ul>
-            <li>Helped build the automated testing library and grow test coverage from nothing to a required part of the definition of done.</li>
-          </ul>
-        </li>
-        <li class="role">
-          <div class="role-header">
-            <span class="role-title">Automation Test Developer Co-op</span>
-            <span class="role-meta">Sep 2019 – May 2020</span>
-          </div>
-          <ul>
-            <li>Joined as a co&#8209;op student during my Computer Science degree.</li>
-          </ul>
-        </li>
-      </ol>
-    </section>
+        </div>
 
-    <section id="gallery" class="section">
-      <h2><span class="section-number">03</span> Gallery</h2>
-      <div class="photo-grid">
-        <figure>
-          <picture>
-            <source type="image/avif" srcset="assets/img/maui-700.avif 700w, assets/img/maui-1400.avif 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
-            <source type="image/webp" srcset="assets/img/maui-700.webp 700w, assets/img/maui-1400.webp 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
-            <img src="assets/img/maui.jpg" alt="Coastal view in Maui" loading="lazy" decoding="async" width="1400" height="929" />
-          </picture>
-          <figcaption>Maui, Hawaii</figcaption>
-        </figure>
-        <figure>
-          <picture>
-            <source type="image/avif" srcset="assets/img/milan-700.avif 700w, assets/img/milan-1400.avif 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
-            <source type="image/webp" srcset="assets/img/milan-700.webp 700w, assets/img/milan-1400.webp 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
-            <img src="assets/img/milan.jpg" alt="Architecture in Milan" loading="lazy" decoding="async" width="1400" height="1050" />
-          </picture>
-          <figcaption>Milan, Italy</figcaption>
-        </figure>
-        <figure>
-          <picture>
-            <source type="image/avif" srcset="assets/img/chalkidiki-700.avif 700w, assets/img/chalkidiki-1400.avif 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
-            <source type="image/webp" srcset="assets/img/chalkidiki-700.webp 700w, assets/img/chalkidiki-1400.webp 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
-            <img src="assets/img/chalkidiki.jpg" alt="Coastline in Chalkidiki" loading="lazy" decoding="async" width="1400" height="1050" />
-          </picture>
-          <figcaption>Chalkidiki, Greece</figcaption>
-        </figure>
-        <figure>
-          <picture>
-            <source type="image/avif" srcset="assets/img/towerofhercules-700.avif 700w, assets/img/towerofhercules-1400.avif 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
-            <source type="image/webp" srcset="assets/img/towerofhercules-700.webp 700w, assets/img/towerofhercules-1400.webp 1400w" sizes="(max-width: 40rem) calc(100vw - 2.5rem), 22rem" />
-            <img src="assets/img/towerofhercules.jpg" alt="The Tower of Hercules" loading="lazy" decoding="async" width="1400" height="1050" />
-          </picture>
-          <figcaption>Tower of Hercules, Spain</figcaption>
-        </figure>
+        <ol class="strata-column">
+          <li class="stratum stratum-active" style="--months: 2; --resist: 0.62" data-rock="siltstone">
+            <div class="stratum-age" aria-hidden="true"><b>2026</b> Oct</div>
+            <div class="stratum-rock" aria-hidden="true"><span></span></div>
+            <div class="stratum-body">
+              <div class="role-header">
+                <span class="role-title">Manager, Software Engineering</span>
+                <span class="role-meta">Oct 2026 – Present · still accumulating</span>
+              </div>
+              <ul>
+                <li>Lead a team of 6–8 that owns the product’s extensions and integrations, including parts of authentication.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stratum" style="--months: 22; --resist: 0.95" data-rock="conglomerate">
+            <div class="stratum-age" aria-hidden="true"><b>2024</b> Dec</div>
+            <div class="stratum-rock" aria-hidden="true"><span></span><i class="dike dike-mba dike-top" style="--top: 6%"></i></div>
+            <div class="stratum-body">
+              <div class="role-header">
+                <span class="role-title">Senior Lead Software Engineer</span>
+                <span class="role-meta">Dec 2024 – Oct 2026 · 22 mo</span>
+              </div>
+              <ul>
+                <li>Built tooling for an agentic AI platform that shipped inside the product.</li>
+                <li>Helped ship an agentic, customizable module that guides users through entering investments.</li>
+                <li>Championed the extensions and integrations area before moving into management.</li>
+              </ul>
+              <p class="intrusion-note"><i></i>MBA, Simon Fraser University · 2024–2026</p>
+            </div>
+          </li>
+          <li class="stratum" style="--months: 8; --resist: 0.7" data-rock="shale">
+            <div class="stratum-age" aria-hidden="true"><b>2024</b> Apr</div>
+            <div class="stratum-rock" aria-hidden="true"><span></span><i class="dike dike-mba dike-base" style="--bottom: 62.5%"></i></div>
+            <div class="stratum-body">
+              <div class="role-header">
+                <span class="role-title">Software Developer</span>
+                <span class="role-meta">Apr 2024 – Dec 2024 · 8 mo</span>
+              </div>
+              <ul>
+                <li>Joined the team building a new risk management module, which lets customers manage risk top&#8209;down, starting from the risk itself, alongside the product’s bottom&#8209;up, asset&#8209;level view.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stratum" style="--months: 25; --resist: 1" data-rock="limestone">
+            <div class="stratum-age" aria-hidden="true"><b>2022</b> Apr</div>
+            <div class="stratum-rock" aria-hidden="true"><span></span></div>
+            <div class="stratum-body">
+              <div class="role-header">
+                <span class="role-title">Investment Valuation Team Lead</span>
+                <span class="role-meta">Apr 2022 – May 2024 · 25 mo</span>
+              </div>
+              <ul>
+                <li>Led a team of 8–10 that owned investment valuation, including investment entry, forecasting and alternative valuation.</li>
+                <li>The team delivered the product’s first machine-learning feature, a forerunner of the LLM&#8209;enabled workflows that followed.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stratum" style="--months: 7; --resist: 0.74" data-rock="sandstone">
+            <div class="stratum-age" aria-hidden="true"><b>2021</b> Sep</div>
+            <div class="stratum-rock" aria-hidden="true"><span></span></div>
+            <div class="stratum-body">
+              <div class="role-header">
+                <span class="role-title">Software Developer</span>
+                <span class="role-meta">Sep 2021 – Apr 2022 · 7 mo</span>
+              </div>
+              <ul>
+                <li>Moved from test automation into product development on the investment valuation team.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stratum" style="--months: 16; --resist: 0.66" data-rock="dolomite">
+            <div class="stratum-age" aria-hidden="true"><b>2020</b> May</div>
+            <div class="stratum-rock" aria-hidden="true"><span></span><i class="dike dike-top" style="--top: 40%"></i></div>
+            <div class="stratum-body">
+              <div class="role-header">
+                <span class="role-title">Automation Developer</span>
+                <span class="role-meta">May 2020 – Sep 2021 · 16 mo</span>
+              </div>
+              <ul>
+                <li>Helped build the automated testing library and grow test coverage from nothing to a required part of the definition of done.</li>
+              </ul>
+              <p class="intrusion-note"><i></i>BCS, University of British Columbia · 2018–2021</p>
+            </div>
+          </li>
+          <li class="stratum" style="--months: 8; --resist: 0.8" data-rock="marl">
+            <div class="stratum-age" aria-hidden="true"><b>2019</b> Sep</div>
+            <div class="stratum-rock" aria-hidden="true"><span></span><i class="dike dike-root"></i></div>
+            <div class="stratum-body">
+              <div class="role-header">
+                <span class="role-title">Automation Test Developer Co-op</span>
+                <span class="role-meta">Sep 2019 – May 2020 · 8 mo</span>
+              </div>
+              <ul>
+                <li>Joined as a co&#8209;op student during my Computer Science degree.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <h2><span class="section-number">04</span> Contact</h2>
-      <div class="contact-links">
-        <a class="button button-solid" href="https://github.com/brettpasula" target="_blank" rel="noopener noreferrer" aria-label="Open my GitHub profile in a new tab">
-          <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
-          </svg>
-          GitHub
-        </a>
-        <a class="button button-solid" href="https://www.linkedin.com/in/brettpasula/" target="_blank" rel="noopener noreferrer" aria-label="Open my LinkedIn profile in a new tab">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
-            <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0Z"/>
-          </svg>
-          LinkedIn
-        </a>
+    <div class="unconformity" aria-hidden="true"><div class="unconformity-inner"></div></div>
+
+    <section id="education" class="layer layer-basement" data-layer="Basement">
+      <div class="layer-inner">
+        <div class="layer-label" aria-hidden="true"><b>03</b><span>Basement</span></div>
+        <div class="layer-rock" data-rock="granite" style="--resist: 1" aria-hidden="true"><span></span></div>
+        <div class="layer-body">
+          <h2>Education</h2>
+
+          <details open>
+            <summary>
+              <span class="edu-title">Bachelor of Science, Geology</span>
+              <span class="edu-meta">University of British Columbia · 2018</span>
+            </summary>
+            <p>
+              I moved to the west coast of Canada in the early 2010s to attend the
+              University of British Columbia (UBC) and play on the Thunderbirds golf
+              team. I graduated with a Bachelor of Science in Geology with
+              Distinction in 2018. As part of my studies I completed courses on
+              geochemistry, geomorphology, GIS, groundwater hydrology, igneous,
+              metamorphic and sedimentary petrology, soils, statistics, structural
+              geology, and volcanology. I worked a summer season in northeast BC
+              assisting with a seismic survey (and back in the lab on off weeks),
+              and another season in the Golden Triangle working with a junior
+              exploration company.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span class="edu-title"><i class="dike-swatch"></i>Master of Business Administration</span>
+              <span class="edu-meta">Simon Fraser University · 2026</span>
+            </summary>
+            <p>
+              I completed my MBA at Simon Fraser University’s Beedie School of
+              Business, complementing my technical background with deeper expertise
+              in leadership, strategy, finance, and operations.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span class="edu-title"><i class="dike-swatch"></i>Bachelor of Computer Science</span>
+              <span class="edu-meta">University of British Columbia · 2021</span>
+            </summary>
+            <p>
+              An introductory programming course I took as part of my former studies
+              initiated my interest in computer programming. In the fall of 2018 I
+              returned to UBC to complete my Bachelor of Computer Science. As part
+              of my BCS degree I completed a co-op term and courses on algorithms,
+              data structures, data visualization, hardware, machine learning,
+              networking and relational databases. I supplemented my degree with
+              additional business courses on financial and managerial accounting,
+              entrepreneurship, ethics, and processes and operations.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="layer layer-eoh" data-layer="End of hole">
+      <div class="layer-inner">
+        <div class="layer-label" aria-hidden="true"><b>EOH</b><span>End of hole</span></div>
+        <div class="layer-rock layer-rock-eoh" data-rock="granite" style="--resist: 1" aria-hidden="true"><span></span></div>
+        <div class="layer-body">
+          <h2>Get in contact</h2>
+          <div class="contact-links">
+            <a class="button button-solid" href="https://github.com/brettpasula" target="_blank" rel="noopener noreferrer" aria-label="Open my GitHub profile in a new tab">
+              <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              GitHub
+            </a>
+            <a class="button button-solid" href="https://www.linkedin.com/in/brettpasula/" target="_blank" rel="noopener noreferrer" aria-label="Open my LinkedIn profile in a new tab">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0Z"/>
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+          <p class="back-to-top">
+            <a class="button" href="#top"><span aria-hidden="true">↑</span> Back to the surface</a>
+          </p>
+          <footer class="site-footer">
+            <p>© <span id="year"></span> Brett Pasula</p>
+          </footer>
+        </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Brett Pasula</p>
-  </footer>
 
   <script src="js/main.js"></script>
 </body>
